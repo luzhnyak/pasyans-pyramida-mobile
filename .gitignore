@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+android/
+ios/
+.env
+.env.local
+*.jks
+*.keystore
+*.apk
+*.aab
+.superpowers/
+.artifacts/
+npm-debug.log*
